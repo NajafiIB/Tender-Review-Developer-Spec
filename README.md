@@ -1,4 +1,4 @@
-# CRM-Bid-NoBid-Tools
+# Tender Review Developer Spec
 
 Developer repository for the tools, AI and chatbot that run bid/no-bid decision making in the company CRM.
 

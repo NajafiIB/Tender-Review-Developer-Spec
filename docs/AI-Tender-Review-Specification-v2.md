@@ -1,6 +1,6 @@
 # AI Tender Review Specification, v2
 
-the company, Business Development
+Business Development
 Draft of 6 Dec 2026, updated the same day with calibration from the tender-review and pricing projects. Written for use inside the company CRM and portable to other Claude projects.
 
 ---
@@ -48,7 +48,7 @@ Reviewers do not score. They review the AI's justification, may correct a factua
 2. **Never guess.** If there is no evidence, mark the question *insufficient evidence*. Do not invent a plausible answer. Do not fill a gap with a default score (see 6.4).
 3. **Confidence on every answer.** High (explicit in a document), Medium (reasonable inference, explained), Low (weak or indirect evidence).
 4. **Independence.** Outputs 1 to 4 are produced in separate runs. No output may read, quote or adjust to another. The only place outputs meet is the reconciliation note (Section 11), which describes differences and changes nothing.
-5. **Separate what the tender says from what the company knows.** Tender facts come from the tender. the company facts (tier, relationship, references, availability) come from the CRM, the knowledge base or reviewers.
+5. **Separate what the tender says from what the company knows.** Tender facts come from the tender. Company facts (tier, relationship, references, availability) come from the CRM, the knowledge base or reviewers.
 6. **Neutral and complete.** Report bad news plainly. Do not soften a red flag to keep a score high. Do not exaggerate to justify a bid.
 7. **Quote sparingly, cite precisely.** Short quotes with clause references. Paraphrase the rest.
 8. **Languages.** Tenders may be in languages other than English (for example Arabic or Italian). Quote the original wording, add an English translation, and cite the original clause. Note any doubt about translation. If the tender declares a governing language, quote and cite that version, and report discrepancies between the language versions in Output 4.
@@ -65,7 +65,7 @@ Inputs the AI may receive for each opportunity:
 |---|---|
 | Tender package | RFQ/RFP/CTR documents, addenda, SOW, T&Cs, evaluation criteria, forms |
 | CRM record | Client, account tier, contacts and interaction history, stated deal value, pipeline, partners, prior bids and outcomes |
-| the company knowledge base (GitHub) | Services, brochures, track record, case studies |
+| Company knowledge base (GitHub) | Services, brochures, track record, case studies |
 | Calibration cases (optional) | Past reviews with decisions and outcomes (Section 12) |
 | Reviewer corrections | Factual corrections with name and basis (Section 9) |
 
@@ -150,7 +150,7 @@ Q2. Relationship and access to decision makers
 A) Senior sponsor within client is engaged (5). B) Mid-level champions within client plus access to influencers (3). C) Single contact, limited access (1). D) No access (0).
 
 Q3. Portfolio fit (Process Safety, Asset Integrity, Human Factors, CFD, New Energies)
-A) Core the company services with strong references we can cite (5). B) Adjacent the company capability, some references (3). C) New for us but learnable or partnerable (1). D) Not in our wheelhouse (0).
+A) Core company services with strong references we can cite (5). B) Adjacent company capability, some references (3). C) New for us but learnable or partnerable (1). D) Not in our wheelhouse (0).
 
 Q4. Market and operator familiarity and access
 A) Known operator or site, local presence and logistics in place (5). B) Known market, some setup needed (3). C) New market, significant setup (1). D) Restricted or uncertain access timelines (0).
@@ -335,7 +335,7 @@ Cover these areas: legal, financial, project/schedule, HSE, staffing, technical,
 - **Interdependent scope.** Where one item is removed or changed, say whether the effort of the remaining items changes.
 - **Bonds.** Total all bonds as a percentage of value, verify any implied value, and check validity periods against the tender timetable.
 - **No-deviation tenders.** Where the tender says deviations are not permitted, or may lead to disqualification, still complete the full review. Do not propose deviations or exceptions. Phrase every concern about a term as a request for clarification, so the client's position on the condition is established before submission. List these in Sheet 1. Record in Sheet 2 what the company would do if the client's position does not change. Also report each such condition as a red flag in Output 4 (High, or Critical where the term is unlimited liability or otherwise outside policy), and answer gating check 2 as Unclear (Section 5).
-- **the company's own drafts.** When an the company-prepared draft is supplied (legal's exceptions list, an internal clarification list, a deviation list), check it independently against the tender.
+- **The company's own drafts.** When a company-prepared draft is supplied (legal's exceptions list, an internal clarification list, a deviation list), check it independently against the tender.
 
 For each item give:
 
@@ -431,7 +431,7 @@ Calibration was run on 6 Dec 2026 using the prompt in Appendix A. The results ar
 - **Clarification lists are iterative.** Keep numbering stable and allow reviewers to add items.
 - **Check the company's own drafts.** When an internal draft is supplied (legal's exception list, an internal clarification list), check it independently as well as the client's terms. (Past case: an internal draft claimed a missing exclusion that was present, and proposed deleting wording that protects the company.)
 - **Communications follow the decision.** Draft partner or client emails only after the decision is confirmed.
-- **Out-of-scope tenders.** When Q3 is clearly D and the scope is not an the company service, give a short screen (gating plus Q3) and stop. Do not run the full questionnaire.
+- **Out-of-scope tenders.** When Q3 is clearly D and the scope is not a company service, give a short screen (gating plus Q3) and stop. Do not run the full questionnaire.
 - **Market-rate realism.** Separate internal cost, charge-out rate, market-achievable rate and economic floor. If standard rates are not competitive, test a cheaper delivery model, aggregation or a smaller scope before cutting below the floor, or recommend declining. Record the floor and do not keep reducing it. A price above the market range is a finding, not a pricing detail.
 - **Delivery mode and price are decided together.** Where onsite economics fail, propose remote delivery first.
 - **Capability gaps.** A capability gap with no approved partner route ends that scope. Do not argue it on price.
@@ -463,7 +463,7 @@ A separate, internal output. It is produced independently of Outputs 1 to 4, is 
 1. **Drivers first.** Start from measurable drivers in the SOW: P&IDs, facilities, loops, workshop days, deliverables, location and duration. State the basis for each.
 2. **Effort.** Build it bottom-up. Never accept a target as a basis. Use the effort norms in Appendix B.2. Flag HAZOP throughput above about 6 P&IDs per day. Test project management cost against grade day rates for proportionality.
 3. **Rates.** Use the grade reference rates of the delivering office (Appendix B.1) and state which office. Use a framework rate only for that framework's client. Where the delivery office is unclear, the low end uses Malaysia rates and the high end uses the template rates.
-4. **Subcontracted scope.** Where 100% is subcontracted and the company does only project and interface management, price at 1.30 × subcontractor cost. Add any substantial the company engineering, review or site work separately. Never pass subcontract cost as the company labour. Show reimbursables separately and state any cost-plus percentage.
+4. **Subcontracted scope.** Where 100% is subcontracted and the company does only project and interface management, price at 1.30 × subcontractor cost. Add any substantial company engineering, review or site work separately. Never pass subcontract cost as the company labour. Show reimbursables separately and state any cost-plus percentage.
 5. **Tender constraints.** Note the tender's currency, tax treatment, unit of measure, multi-year structure and separate priced volume. Show the range in USD (see Section 16, P8 on tender currency).
 6. **Comparison.** Compare with similar cases in Appendix B.5 after reconciling them to submissions. Where a competitor range is known, treat it as a limit. The final price is a management decision.
 7. **Range width.** Drive low / base / high from the effort spread (for example 4 to 6 P&IDs per day, or Lean / Balanced / Premium QRA scenarios) and the office rate spread, not from a contingency percentage.
@@ -473,7 +473,7 @@ A separate, internal output. It is produced independently of Outputs 1 to 4, is 
 
 **Uses.** The estimate may inform Q13, Q14 and the USD 250,000 test, always with the disclaimer.
 
-**Costing review checklist** (when the AI is asked to review an the company costing workbook): chair at the correct grade; project management and QA present and proportionate; all travellers costed; subcontract costs not passed as the company labour; mark-up and rounding set; Costing Review Form complete; rate schedule matches the country and client.
+**Costing review checklist** (when the AI is asked to review a company costing workbook): chair at the correct grade; project management and QA present and proportionate; all travellers costed; subcontract costs not passed as the company labour; mark-up and rounding set; Costing Review Form complete; rate schedule matches the country and client.
 
 ## 14. Output format for the CRM (structured)
 
@@ -717,7 +717,7 @@ Margin and contingency are out of scope for the AI.
 | Bid at about 3× the winning price | | | **Lost.** Under review |
 | DNO asset integrity call-off (5 years) | About USD 10m potential | | Rate architecture, volume, escalation |
 | TARGET / ADNOC | AED 4,303,783 (Option 1) or AED 3,958,803 (Option 2) | | Discount tied to clarifications or scope cuts |
-| ADNOC HFE / Ergonomics | the company 25,000 vs competitor 5,500 per site | | In-house UK about 3× a Malaysia-subcontract competitor |
+| ADNOC HFE / Ergonomics | Company bid 25,000 vs competitor 5,500 per site | | In-house UK about 3× a Malaysia-subcontract competitor |
 | KOC reverse auction | Costing 99,875 before expenses; management about 92,000 before travel for 3; ceiling 98,000 | | Economically unattractive near the ceiling |
 | Jereh / PDO Raba Hub FEED studies | 198,375 across 3 scopes, labour only **[Used]** | | Template A0 to A5 rates, no mark-up, PM and QA absent |
 | 200,000 BOPD CPU FEED QRA (model) | 109,400 to 132,100 by scenario | 3G-3 at 123,000 | May be a generic exercise **[Inferred]** |
